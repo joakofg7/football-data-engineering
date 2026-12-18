@@ -1,0 +1,51 @@
+{
+  "source": "OpenLigaDB",
+  "license": "ODbL 1.0",
+  "generated_utc": "2026-12-18T10:43:50+00:00",
+  "seasons": [
+    {
+      "season": 2023,
+      "records": 306,
+      "teams": 18,
+      "matchdays": 34,
+      "finished": 306,
+      "goals": 985,
+      "team_match_rows": 612,
+      "checks": {
+        "schedule_complete": true,
+        "unique_fixture_ids": true,
+        "valid_final_scores": true,
+        "team_rows_balanced": true,
+        "goals_reconciled": true,
+        "points_reconciled": true,
+        "foreign_keys_valid": true
+      },
+      "source_url": "https://api.openligadb.de/getmatchdata/bl1/2023",
+      "retrieved_utc": "2026-12-18T10:42:21+00:00",
+      "sha256": "22b46d175a19705db2334a4c557132bc9ab159aec540ca46d51c7e2492095e1e",
+      "timestamp_basis": "snapshot file modification time"
+    },
+    {
+      "season": 2024,
+      "records": 306,
+      "teams": 18,
+      "matchdays": 34,
+      "finished": 306,
+      "goals": 959,
+      "team_match_rows": 612,
+      "checks": {
+        "schedule_complete": true,
+        "unique_fixture_ids": true,
+        "valid_final_scores": true,
+        "team_rows_balanced": true,
+        "goals_reconciled": true,
+        "points_reconciled": true,
+        "foreign_keys_valid": true
+      },
+      "source_url": "https://api.openligadb.de/getmatchdata/bl1/2024",
+      "retrieved_utc": "2026-12-18T10:42:42+00:00",
+      "sha256": "dc8d51cda1385ccc415ea15bbcbd5b4533d82b2c5fe4ac1da670b154cddd8522",
+      "timestamp_basis": "snapshot file modification time"
+    }
+  ]
+}
